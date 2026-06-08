@@ -1,0 +1,12 @@
+{
+	"lobbymodfilter_language_name": "English (US)",
+	"lobbymodfilter_crimenet_sidebar": "Mod Filter",
+	"lobbymodfilter_options_title": "Mod Filter",
+	"lobbymodfilter_options_enabled": "Status: Enabled",
+	"lobbymodfilter_options_disabled": "Status: Disabled",
+	"lobbymodfilter_options_blacklist": "Blacklist: ",
+	"lobbymodfilter_options_toggle": "Toggle On/Off",
+	"lobbymodfilter_options_reload_blacklist": "Reload Blacklist",
+	"lobbymodfilter_options_close": "Close",
+	"lobbymodfilter_options_language_title": "Language"
+}

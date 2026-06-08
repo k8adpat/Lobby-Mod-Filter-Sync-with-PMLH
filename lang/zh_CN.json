@@ -1,0 +1,12 @@
+{
+	"lobbymodfilter_language_name": "简体中文 (中国)",
+	"lobbymodfilter_crimenet_sidebar": "Mod过滤器",
+	"lobbymodfilter_options_title": "Mod过滤器",
+	"lobbymodfilter_options_enabled": "状态：已启用",
+	"lobbymodfilter_options_disabled": "状态：已停用",
+	"lobbymodfilter_options_blacklist": "列表：",
+	"lobbymodfilter_options_toggle": "启用/停用",
+	"lobbymodfilter_options_reload_blacklist": "重载列表",
+	"lobbymodfilter_options_close": "关闭",
+	"lobbymodfilter_options_language_title": "语言"
+}
